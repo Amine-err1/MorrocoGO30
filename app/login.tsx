@@ -68,10 +68,12 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: 16,
     justifyContent: 'center',
+    backgroundColor: '#fff', // Changed background color to white
   },
   title: {
     marginBottom: 24,
     textAlign: 'center',
+    color: '#000', // Changed text color to black
   },
   error: {
     color: 'red',
@@ -85,6 +87,7 @@ const styles = StyleSheet.create({
     padding: 12,
     marginBottom: 16,
     fontSize: 16,
+    color: '#000', // Changed text color to black
   },
   button: {
     backgroundColor: '#7A1F16',
